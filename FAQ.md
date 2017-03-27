@@ -37,7 +37,7 @@ Vous aurez besoin de [Git](https://git-scm.com) pour cloner le projet. Après l'
 
 <h4><a name="erreurWebcamHttp">J'ai un message "unable to get access to your webcam"</a></h4>
 
-Il semble que vous avez installé Mindbooksur un serveur HTTP.
+Il semble que vous avez installé Mindbook sur un serveur HTTP.
 Pour fonctionner correctement, vous devez installer Mindbook sur un serveur qui supporte le protocole HTTPS.
 
 <h4><a name="erreurRecupDoc">J'obtiens un message "La session est suspendue ou terminée." en tant qu'invité.</a></h4>
