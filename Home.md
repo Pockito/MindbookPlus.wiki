@@ -1,4 +1,4 @@
 # Bienvenue sur le Wiki de Mindbook.
 
-### Vous recherchez de l'aide concernant l'Extension Chrome Mindbook ?
-Consultez la section de la FAQ associée.
+### Besoin d'aide sur l'installation ou l'utilisation de Mindbook ?
+Consultez notre section FAQ.
