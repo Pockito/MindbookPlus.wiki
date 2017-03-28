@@ -13,7 +13,7 @@ L'extension Chrome Uniview permet a un animateur de partager son écran lors d'u
 
 # Utilisation
 
-1. Dans la page des extensions Chrome, cliquez sur "Options" pour l'extension Uniview.
+1. Dans la page des extensions Chrome, cliquez sur "Options" pour l'extension Mindbook.
 ***
 <img src="https://github.com/Pockito/Uniview/raw/master/wiki/FAQ/extension_installee_cliquer.JPG" width="700px">
 
