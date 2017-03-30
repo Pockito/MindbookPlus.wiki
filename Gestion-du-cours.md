@@ -5,6 +5,8 @@ En tant que professeur vous pourrez intéragir avec les étudiants à l'aide 4 m
 - Le QCM
 - Le chat
 
+### Comment diffuser en direct ?
+
 Pour diffuser votre webcam cliquez sur le bouton "Diffuser".
 
 Pour diffusez votre bureau : 
